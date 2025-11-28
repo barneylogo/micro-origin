@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ご注文ありがとうございます - Micro Gallery</title>
+</head>
+<body style="margin: 0; padding: 0; background-color: #F5F5F5; font-family: 'Noto Sans JP', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;">
+  
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color: #F5F5F5; padding: 40px 20px;">
+    <tr>
+      <td align="center">
+        
+        <!-- メインコンテナ -->
+        <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="max-width: 600px; background-color: #FFFFFF;">
+          
+          <!-- ヘッダー -->
+          <tr>
+            <td style="background-color: #111111; padding: 44px 32px; text-align: center; border-radius: 14px 14px 0 0;">
+              <h1 style="color: #FFFFFF; font-size: 22px; font-weight: 300; margin: 0; letter-spacing: 0.2em;">Micro Gallery</h1>
+            </td>
+          </tr>
+          
+          <!-- コンテンツ -->
+          <tr>
+            <td style="padding: 52px 32px; background-color: #FFFFFF;">
+              
+              <!-- 見出し -->
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+                <tr>
+                  <td>
+                    <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 8px;">
+                      <div style="width: 32px; height: 2px; background-color: #C8A878;"></div>
+                      <h2 style="color: #111111; font-size: 18px; font-weight: 500; margin: 0; line-height: 1.5;">ご注文ありがとうございます</h2>
+                    </div>
+                  </td>
+                </tr>
+              </table>
+              
+              <!-- テキスト -->
+              <p style="color: #666666; font-size: 14px; line-height: 1.7; margin: 0 0 32px 0;">
+                {{CUSTOMER_NAME}} 様<br />
+                <br />
+                この度はMicro Galleryでアート作品をご購入いただき、<br />
+                誠にありがとうございます。
+              </p>
+              
+              <!-- 情報カード -->
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color: #F5F5F5; border: 1px solid #C8A878; border-radius: 8px; margin-top: 36px; margin-bottom: 36px;">
+                <tr>
+                  <td style="padding: 36px;">
+                    
+                    <!-- 注文番号 -->
+                    <div style="margin-bottom: 28px;">
+                      <div style="color: #666666; font-size: 12px; margin-bottom: 10px;">注文番号</div>
+                      <div style="color: #111111; font-size: 14px; font-weight: 500;">{{ORDER_ID}}</div>
+                    </div>
+                    
+                    <!-- 作品名 -->
+                    <div style="margin-bottom: 28px;">
+                      <div style="color: #666666; font-size: 12px; margin-bottom: 10px;">作品名</div>
+                      <div style="color: #111111; font-size: 14px; font-weight: 500;">{{WORK_TITLE}}</div>
+                    </div>
+                    
+                    <!-- アーティスト -->
+                    <div style="margin-bottom: 28px;">
+                      <div style="color: #666666; font-size: 12px; margin-bottom: 10px;">アーティスト</div>
+                      <div style="color: #111111; font-size: 14px;">{{ARTIST_NAME}}</div>
+                    </div>
+                    
+                    <!-- 購入金額 -->
+                    <div style="margin-bottom: 28px;">
+                      <div style="color: #666666; font-size: 12px; margin-bottom: 10px;">購入金額</div>
+                      <div style="color: #111111; font-size: 22px; font-weight: 600;">¥{{PRICE}}</div>
+                    </div>
+                    
+                    <!-- お届け先 -->
+                    <div>
+                      <div style="color: #666666; font-size: 12px; margin-bottom: 10px;">お届け先</div>
+                      <div style="color: #333333; font-size: 14px; line-height: 1.7;">
+                        {{POSTAL_CODE}}<br />
+                        {{ADDRESS_LINE1}}<br />
+                        {{ADDRESS_LINE2}}
+                      </div>
+                    </div>
+                    
+                  </td>
+                </tr>
+              </table>
+              
+              <!-- 情報ボックス -->
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color: #FFFFFF; border-left: 3px solid #C8A878; border-radius: 6px; margin-top: 28px;">
+                <tr>
+                  <td style="padding: 20px;">
+                    <p style="color: #666666; font-size: 13px; line-height: 1.7; margin: 0;">
+                      作品の発送準備が整い次第、配送状況をメールでお知らせいたします。<br />
+                      大切にお届けいたしますので、到着までしばらくお待ちください。
+                    </p>
+                  </td>
+                </tr>
+              </table>
+              
+              <!-- ボタン -->
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-top: 44px;">
+                <tr>
+                  <td align="center">
+                    <a href="{{ORDER_URL}}" style="display: inline-block; padding: 16px 48px; background-color: #111111; color: #FFFFFF; text-decoration: none; border-radius: 6px; font-size: 14px; font-weight: 600;">注文詳細を確認</a>
+                  </td>
+                </tr>
+              </table>
+              
+            </td>
+          </tr>
+          
+          <!-- フッター -->
+          <tr>
+            <td style="padding: 40px 32px; background-color: #FFFFFF; text-align: center; border-top: 1px solid #E5E5E5;">
+              <p style="color: #666666; font-size: 12px; margin: 0 0 6px 0;">Micro Gallery</p>
+              <p style="color: #666666; font-size: 11px; margin: 0;">このメールは送信専用です</p>
+            </td>
+          </tr>
+          
+        </table>
+        
+      </td>
+    </tr>
+  </table>
+  
+</body>
+</html>

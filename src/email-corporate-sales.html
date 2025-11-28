@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>展示作品が販売されました - Micro Gallery</title>
+</head>
+<body style="margin: 0; padding: 0; background-color: #F5F5F5; font-family: 'Noto Sans JP', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;">
+  
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background-color: #F5F5F5; padding: 40px 20px;">
+    <tr>
+      <td align="center">
+        
+        <!-- メインコンテナ -->
+        <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="max-width: 600px; background-color: #FFFFFF;">
+          
+          <!-- ヘッダー -->
+          <tr>
+            <td style="background-color: #111111; padding: 36px 28px; text-align: center; border-radius: 12px 12px 0 0;">
+              <h1 style="color: #FFFFFF; font-size: 20px; font-weight: 500; margin: 0; letter-spacing: 0.1em;">Micro Gallery</h1>
+            </td>
+          </tr>
+          
+          <!-- コンテンツ -->
+          <tr>
+            <td style="padding: 40px 28px; background-color: #FFFFFF;">
+              
+              <!-- 見出し -->
+              <h2 style="color: #111111; font-size: 18px; font-weight: 600; margin: 0 0 4px 0; line-height: 1.4; padding-bottom: 12px; border-bottom: 2px solid #C8A878;">展示作品が販売されました</h2>
+              
+              <!-- テキスト -->
+              <p style="color: #666666; font-size: 14px; line-height: 1.7; margin: 0 0 28px 0;">
+                貴社で展示中の作品が販売されました。売上詳細は下記の通りです。
+              </p>
+              
+              <!-- 情報テーブル -->
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border: 1px solid #C8A878; border-radius: 4px; margin-top: 28px; margin-bottom: 28px;">
+                
+                <!-- 展示スペースID -->
+                <tr>
+                  <td style="padding: 16px; background-color: #F5F5F5; border-bottom: 1px solid #E5E5E5; font-size: 13px; color: #666666; font-weight: 500; width: 40%;">展示スペースID</td>
+                  <td style="padding: 16px; border-bottom: 1px solid #E5E5E5; font-size: 14px; color: #333333; font-weight: 500;">{{SPACE_ID}}</td>
+                </tr>
+                
+                <!-- 展示スペース名 -->
+                <tr>
+                  <td style="padding: 16px; background-color: #F5F5F5; border-bottom: 1px solid #E5E5E5; font-size: 13px; color: #666666; font-weight: 500;">展示スペース名</td>
+                  <td style="padding: 16px; border-bottom: 1px solid #E5E5E5; font-size: 14px; color: #333333; font-weight: 500;">{{SPACE_NAME}}</td>
+                </tr>
+                
+                <!-- 作品名 -->
+                <tr>
+                  <td style="padding: 16px; background-color: #F5F5F5; border-bottom: 1px solid #E5E5E5; font-size: 13px; color: #666666; font-weight: 500;">作品名</td>
+                  <td style="padding: 16px; border-bottom: 1px solid #E5E5E5; font-size: 14px; color: #333333;">{{WORK_TITLE}}</td>
+                </tr>
+                
+                <!-- 販売価格 -->
+                <tr>
+                  <td style="padding: 16px; background-color: #F5F5F5; border-bottom: 1px solid #E5E5E5; font-size: 13px; color: #666666; font-weight: 500;">販売価格</td>
+                  <td style="padding: 16px; border-bottom: 1px solid #E5E5E5; font-size: 16px; color: #333333; font-weight: 600;">¥{{PRICE}}</td>
+                </tr>
+                
+                <!-- 貴社への収益配分 -->
+                <tr>
+                  <td style="padding: 16px; background-color: #F5F5F5; font-size: 13px; color: #666666; font-weight: 500;">貴社への収益配分</td>
+                  <td style="padding: 16px; font-size: 20px; color: #111111; font-weight: 700;">¥{{REVENUE}}</td>
+                </tr>
+                
+              </table>
+              
+              <!-- 説明テキスト -->
+              <p style="color: #666666; font-size: 14px; line-height: 1.7; margin: 0 0 28px 0;">
+                次回の展示作品選定をお願いいたします。<br />
+                売上詳細は法人ダッシュボードからご確認いただけます。
+              </p>
+              
+              <!-- ボタン -->
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-top: 36px;">
+                <tr>
+                  <td align="center">
+                    <a href="{{DASHBOARD_URL}}" style="display: inline-block; padding: 14px 40px; background-color: #111111; color: #FFFFFF; text-decoration: none; border-radius: 6px; font-size: 14px; font-weight: 600;">ダッシュボードを確認</a>
+                  </td>
+                </tr>
+              </table>
+              
+            </td>
+          </tr>
+          
+          <!-- フッター -->
+          <tr>
+            <td style="padding: 32px 28px; background-color: #F5F5F5; text-align: center;">
+              <p style="color: #666666; font-size: 12px; margin: 0 0 6px 0;">Micro Gallery</p>
+              <p style="color: #666666; font-size: 11px; margin: 0;">このメールは送信専用です</p>
+            </td>
+          </tr>
+          
+        </table>
+        
+      </td>
+    </tr>
+  </table>
+  
+</body>
+</html>
